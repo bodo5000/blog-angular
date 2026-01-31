@@ -1,0 +1,28 @@
+.hero-background {
+  background-image:
+    linear-gradient(rgba(38, 38, 38, 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(38, 38, 38, 0.5) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.hero-background::after,
+.hero-background::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  z-index: -1;
+  filter: blur(64px);
+}
+
+.hero-background::after {
+  background-color: rgba(255, 105, 0, 0.2);
+  left: 5%;
+  top: 20%;
+}
+.hero-background::before {
+  background-color: rgba(255, 105, 0, 0.1);
+  top: 60%;
+  right: 5%;
+}

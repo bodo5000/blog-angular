@@ -1,0 +1,11 @@
+.footer-header h3 {
+  font-size: 18px;
+  font-weight: bold;
+  position: relative;
+}
+
+.footer-shape {
+  width: 30px;
+  height: 2px;
+  background-image: var(--yellow-gradient);
+}

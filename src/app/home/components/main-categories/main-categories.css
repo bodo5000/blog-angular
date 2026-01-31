@@ -1,0 +1,59 @@
+.main-categories {
+  background-color: #111111;
+}
+.main-categories header h2 {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.main-categories .category-card {
+  background-color: var(--dark-gray);
+  border: 1px solid #2b2a2a;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  transition: transform 0.4s;
+}
+
+.main-categories .category-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: var(--yellow-gradient);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: -1;
+}
+
+.main-categories .category-card:hover::before {
+  opacity: 1;
+}
+
+.main-categories .category-card:hover {
+  transform: translateY(-4px);
+}
+
+.category-card .icon {
+  width: 50px;
+  height: 50px;
+  background-color: var(--dark-orange);
+  border: 1px solid var(--deep-orange);
+  color: var(--deep-orange);
+  transition: color 1s;
+}
+
+.category-card:hover .icon {
+  color: white;
+}
+
+.category-card span {
+  color: var(--light-gray);
+  transition: color 0.4s;
+}
+
+.category-card:hover span {
+  color: white;
+}

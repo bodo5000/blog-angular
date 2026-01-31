@@ -1,1 +1,83 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --main-color: linear-gradient(to right, #f66e14, #f54a00);
+  --yellow-gradient: linear-gradient(to top left, #f1ac00, #ff6e00);
+  --deep-orange: #ff6900;
+  --light-orange: #914511;
+  --yellow-orange: #fa8e1b;
+  --dark-orange: #24160b;
+  --dark-gray: #161616;
+  --light-gray: #737373;
+  --deep-dark: #0a0a0a;
+  --transform-up: translateY(-3px);
+  --transform-end: translateX(-4px);
+}
+
+body {
+  background-color: var(--deep-dark);
+  font-family: 'Tajawal', sans-serif;
+  color: white;
+}
+
+.main-btn,
+.secondary-btn {
+  border: none;
+  outline: none;
+  border-radius: 1.2rem;
+  padding: 0.8rem 1.4rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+.main-btn {
+  background-image: var(--main-color);
+}
+.secondary-btn {
+  background-color: transparent;
+  border: 1px solid rgb(192, 191, 191);
+  transition:
+    background-color 0.3s,
+    border 0.3s;
+}
+.main-btn,
+.main-btn i {
+  transition: transform 0.5s;
+}
+.main-btn:hover {
+  transform: var(--transform-up);
+}
+.main-btn:hover i {
+  transform: var(--transform-end);
+}
+.secondary-btn:hover {
+  background-color: var(--dark-orange);
+  border-color: var(--deep-orange);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+}
+.icon-container {
+  width: 40px;
+  height: 40px;
+  transition: background-color 0.4s;
+}
+.icon-container:hover {
+  background-color: var(--light-gray);
+}
+.icon-container i {
+  color: var(--light-gray);
+  transition: color 0.4s;
+}
+.icon-container:hover i {
+  color: var(--deep-orange);
+}
+.section-padding {
+  padding: 8rem 0;
+}

@@ -1,0 +1,39 @@
+<section class="subscribe section-padding d-flex align-items-center justify-content-center">
+  <div class="text-center subscribe-container p-5 rounded-4 position-relative">
+    <div class="icon d-flex mx-auto align-items-center justify-content-center rounded-3 mb-4">
+      <i class="fa-solid fa-envelope fa-2xl"></i>
+    </div>
+
+    <h2 class="fw-bold">
+      اشترك في
+      <span>نشرتنا الإخبارية</span>
+    </h2>
+
+    <p class="text-secondary">
+      احصل على نصائح التصوير الحصرية ودروس جديدة مباشرة في بريدك الإلكتروني
+    </p>
+
+    <form class="d-flex align-items-center justify-content-center gap-2 mt-4">
+      <input
+        type="email"
+        class="rounded-3"
+        id="email"
+        placeholder="أدخل بريدك الإلكتروني"
+        required
+      />
+      <button type="submit" class="main-btn">اشترك الآن</button>
+    </form>
+
+    <div class="footer mt-5 d-flex flex-wrap align-items-center justify-content-around gap-2">
+      <div>
+        @for (avatar of avatarList; track $index) {
+          <img [src]="avatar" alt="avatar-{{ $index }}" width="25px" class="rounded-circle" />
+        }
+      </div>
+
+      <span class="text-secondary">انضم لـ <span class="text-white">+10,000</span> مصور </span>
+      <span class="text-secondary">بدون إزعاج </span>
+      <span class="text-secondary">إلغاء الاشتراك في أي وقت </span>
+    </div>
+  </div>
+</section>

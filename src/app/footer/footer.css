@@ -1,0 +1,97 @@
+footer {
+  border-top: 1px solid #2c2a2a;
+}
+
+footer .first-col a div {
+  width: 40px;
+  height: 40px;
+  background-color: var(--deep-orange);
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  transition: transform 0.4s;
+}
+
+footer .first-col a:hover div {
+  transform: scale(1.1);
+}
+
+footer .first-col p,
+footer .last-col p {
+  font-size: 14px;
+}
+
+footer .d-flex .icon {
+  width: 40px;
+  height: 40px;
+  background-color: var(--dark-gray);
+  color: white;
+  transition:
+    transform 0.4s,
+    background-color 0.4s;
+}
+
+footer .d-flex .icon:hover {
+  transform: scale(1.1);
+  background-color: var(--deep-orange);
+}
+
+.links a span {
+  font-size: 14px;
+  color: var(--light-gray);
+  transition: color 0.4s;
+}
+
+.links a i {
+  color: var(--deep-orange);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.links a {
+  transition: transform 0.4s;
+}
+
+.links a:hover {
+  transform: translateX(-8px);
+}
+.links a:hover span {
+  color: var(--deep-orange);
+}
+
+.links a:hover i {
+  opacity: 1;
+}
+
+form input[type='email'] {
+  background-color: var(--dark-gray);
+  border: 1px solid transparent;
+  width: 75%;
+  padding: 0.3rem 0.9rem;
+}
+
+form input[type='email']:focus {
+  border: 1px solid var(--deep-orange);
+  outline: none;
+}
+
+footer .d-flex:last-child p {
+  font-size: 13px;
+}
+
+footer .d-flex:last-child p i {
+  color: var(--deep-orange);
+}
+
+footer .d-flex:last-child .d-flex a {
+  font-size: 14px;
+  color: var(--light-gray);
+  transition: color 0.4s;
+}
+footer .d-flex:last-child .d-flex a:hover {
+  color: var(--deep-orange);
+}
+
+footer > .d-flex:last-child {
+  border-top: 1px solid #2c2a2a;
+}

@@ -1,0 +1,119 @@
+<footer class="">
+  <div class="container">
+    <div class="row p-5">
+      <div class="col-md-3">
+        <div class="first-col">
+          <a href="" class="d-flex align-items-center gap-2 mb-3" routerLink="/">
+            <div class="d-flex aling-items-center justify-content-center rounded-3">ع</div>
+            <span class="text-white h5 fw-bold">{{ siteInfo.name }}</span>
+          </a>
+
+          <p class="text-secondary mb-4">{{ siteInfo.description }}</p>
+
+          <div class="d-flex align-items-center gap-2">
+            <a
+              class="icon d-flex align-items-center justify-content-center rounded-3"
+              [href]="siteInfo.social.twitter"
+              target="_blank"
+            >
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a
+              class="icon d-flex align-items-center justify-content-center rounded-3"
+              [href]="siteInfo.social.github"
+              target="_blank"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a
+              class="icon d-flex align-items-center justify-content-center rounded-3"
+              [href]="siteInfo.social.linkedin"
+              target="_blank"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a
+              class="icon d-flex align-items-center justify-content-center rounded-3"
+              [href]="siteInfo.social.youtube"
+              target="_blank"
+            >
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="second-col">
+          <footer-header [name]="'استكشف'" />
+
+          <div class="links mt-4">
+            <a routerLink="/" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>الرئيسية</span>
+            </a>
+            <a routerLink="/blog" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>المدونه</span>
+            </a>
+            <a routerLink="/about" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>من نحن</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="third-col">
+          <footer-header [name]="'التصنيفات'" />
+
+          <div class="links mt-4">
+            <a routerLink="/" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>إضاءة</span>
+            </a>
+            <a routerLink="/blog" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>بورتريه</span>
+            </a>
+            <a routerLink="/about" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>مناظر طبيعية</span>
+            </a>
+
+            <a routerLink="/about" class="d-flex align-items-center gap-1 mb-3">
+              <i class="fa-solid fa-angle-left fa-xs"></i>
+              <span>تقنيات</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="last-col">
+          <footer-header [name]="'ابقى على اطلاع'" />
+          <p class="mt-4 text-secondary">اشترك للحصول على أحدث المقالات و<br />التحديثات.</p>
+
+          <form>
+            <input type="email" placeholder="ادخل بريدك الألكتروني" class="rounded-3" />
+            <button type="submit" class="main-btn d-block mt-3 w-75">اشترك</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="d-flex align-items-center justify-content-between mt-5 px-5 py-3">
+    <p class="text-secondary px-4 mt-3">
+      © 2026 عدسة. صنع بكل <i class="fa fa-heart"></i>جميع الحقوق محفوظة
+    </p>
+
+    <div class="d-flex align-items-center gap-3">
+      <a routerLink="/">سياسه الخصوصيه</a>
+      <a routerLink="/">شروط الخدمه</a>
+    </div>
+  </div>
+</footer>

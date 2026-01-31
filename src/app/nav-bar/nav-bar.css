@@ -1,0 +1,36 @@
+.logo-container {
+  width: 3rem;
+  height: 3rem;
+}
+.logo-info span:nth-child(1) {
+  font-weight: bold;
+  color: white;
+}
+
+.logo-info span:nth-child(2) {
+  font-size: 0.8rem;
+  color: var(--deep-orange);
+}
+
+.navbar-background {
+  background-color: var(--dark-gray);
+}
+
+.hover-link {
+  color: var(--light-gray);
+  transition: color 0.5s;
+}
+
+.hover-link:hover {
+  color: white;
+}
+
+.active-link {
+  background-color: var(--deep-orange);
+  color: white;
+  border-radius: 18px;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+}

@@ -1,0 +1,54 @@
+<section class="section-padding main-articles">
+  <div class="container px-3">
+    <hero-span [title]="'مميز'" />
+    <h2 class="mt-5 fw-bold">مقالات مختارة</h2>
+    <div class="d-flex align-items-center justify-content-between mt-4">
+      <p class="text-secondary fw-bold">محتوى منتقى لبدء رحلة تعلمك</p>
+
+      <a class="main-btn" routerLink="/blog">
+        <span>عرض الكل</span>
+        <i class="fa-solid fa-angle-left"></i>
+      </a>
+    </div>
+
+    <div class="articles-data mt-5 p-3">
+      @for (article of articleList; track article.id) {
+        <a class="article-card rounded-4 mb-4 row g-0" routerLink="/">
+          <div class="col-md-6 article-image">
+            <img [src]="article.image" alt="" class="w-100 h-100 rounded-end-4" />
+          </div>
+
+          <div class="col-md-6 article-content p-4 rounded-start-4">
+            <div class="header d-flex align-items-center gap-4">
+              <span class="rounded-4">{{ article.category }}</span>
+              <span class="text-secondary">
+                <i class="fa-regular fa-clock"></i>
+                {{ article.readTime }}
+              </span>
+            </div>
+
+            <h3 class="my-3 fw-bold">{{ article.title }}</h3>
+            <p class="text-secondary">{{ article.excerpt }}</p>
+
+            <div class="footer d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center gap-2">
+                <div class="author-image">
+                  <img [src]="article.author.avatar" alt="" class="w-100 h-100 rounded-circle" />
+                </div>
+
+                <div class="author-content">
+                  <h4 class="h6 mb-0 text-white">{{ article.author.name }}</h4>
+                  <span class="text-secondary">{{ article.date }} </span>
+                </div>
+              </div>
+              <span class="d-flex gap-2 align-items-center">
+                <span> اقرأ المقال</span>
+                <i class="fas fa-arrow-left"></i>
+              </span>
+            </div>
+          </div>
+        </a>
+      }
+    </div>
+  </div>
+</section>

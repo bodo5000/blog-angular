@@ -1,0 +1,28 @@
+h1 {
+  font-size: 4.5rem;
+}
+
+h1 span {
+  color: var(--deep-orange);
+}
+.analysis-item {
+  background-color: var(--dark-gray);
+  transition: transform 0.4s;
+}
+
+.analysis-item:hover {
+  transform: scale(1.1);
+}
+
+.analysis-item i {
+  font-size: 30px;
+  color: var(--deep-orange);
+}
+.analysis-item span:nth-of-type(1) {
+  font-size: 2rem;
+  color: var(--yellow-orange);
+  font-weight: bold;
+}
+.analysis-item span:nth-of-type(2) {
+  color: var(--light-gray);
+}

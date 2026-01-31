@@ -1,0 +1,68 @@
+<hero-layout>
+  <div class="hero-image text-center">
+    <hero-span [title]="'مرحباً بك في عدسة'" [heroClasses]="['mx-auto']" />
+
+    <div class="hero-content">
+      <h1 class="fw-bold my-5">
+        اكتشف
+        <span> فن</span>
+        <br />
+        التصوير الفوتوغرافي
+      </h1>
+
+      <p class="fs-4 text-secondary mb-5">
+        انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في <br />التصوير.
+      </p>
+
+      <div class="d-flex gap-4 align-items-center justify-content-center">
+        <a class="main-btn" routerLink="/blog">
+          <span>استكشف المقالات</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+
+        <a class="secondary-btn" routerLink="/about">
+          <i class="fa-regular fa-circle-check"></i>
+          <span>اعرف المزيد</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-analysis mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-md-0 col-6 mb-3">
+          <div class="analysis-item d-flex flex-column align-items-center rounded-4 px-5 py-3">
+            <i class="fas fa-newspaper"></i>
+            <span>+50</span>
+            <span>مقالة</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 mb-md-0 col-6 mb-3">
+          <div class="analysis-item d-flex flex-column align-items-center rounded-4 px-5 py-3">
+            <i class="fas fa-users"></i>
+            <span>+10ألف</span>
+            <span>قارئ </span>
+          </div>
+        </div>
+
+        <div class="col-md-3 mb-md-0 col-6 mb-3">
+          <div class="analysis-item d-flex flex-column align-items-center rounded-4 px-5 py-3">
+            <i class="fas fa-folder-open"></i>
+            <span>4</span>
+            <span>تصنيفات</span>
+          </div>
+        </div>
+
+        <div class="col-md-3 mb-md-0 col-6 mb-3">
+          <div class="analysis-item d-flex flex-column align-items-center rounded-4 px-5 py-3">
+            <i class="fas fa-pen-nib"></i>
+            <span>6</span>
+            <span>كاتب</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</hero-layout>

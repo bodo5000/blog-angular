@@ -1,0 +1,105 @@
+.new-categories header h2 {
+  font-size: 3.5rem;
+}
+
+.new-categories header a {
+  color: var(--deep-orange);
+  transition: color 0.4s;
+}
+
+.new-categories header a i {
+  transition: transform 0.4s;
+}
+
+.new-categories header a:hover {
+  color: var(--yellow-orange);
+}
+
+.new-categories header a:hover i {
+  transform: translateX(-3px);
+}
+
+.new-category-card .d-flex span:nth-child(1),
+span:last-child {
+  font-size: 13px;
+}
+
+.new-category-card .d-flex .separator {
+  width: 5px;
+  height: 5px;
+}
+
+.new-category-card .card-info h3 {
+  color: white;
+  transition: color 0.5s;
+}
+
+.new-category-card .card-author {
+  border-top: 1px solid rgba(83, 80, 80, 0.5);
+}
+
+.author-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.author-info h4 {
+  font-size: 15px;
+}
+
+.next-icon {
+  width: 30px;
+  height: 30px;
+  background-color: var(--dark-orange);
+  border: 1px solid var(--deep-orange);
+  transition: background-color 0.4s;
+}
+
+.next-icon i {
+  color: var(--deep-orange);
+  transition: color 0.4s;
+}
+
+.new-category-card:hover .card-info h3 {
+  color: var(--deep-orange);
+}
+
+.new-category-card {
+  transition: transform 0.4s;
+  background-color: var(--dark-gray);
+}
+.new-category-card:hover {
+  transform: translateY(-4px);
+}
+
+.new-category-card:hover .next-icon {
+  background-color: var(--deep-orange);
+}
+
+.new-category-card:hover .next-icon i {
+  color: white;
+}
+
+.category-image {
+  overflow: hidden;
+}
+
+.category-image img {
+  transition: transform 0.4s;
+}
+
+.new-category-card:hover .category-image img {
+  transform: scale(1.1);
+}
+
+.category-image .category {
+  top: 0.6rem;
+  right: 2rem;
+  background-color: black;
+  padding: 0 0.5rem;
+}
+
+.category-image .category span {
+  font-size: 12spx;
+}

@@ -1,0 +1,64 @@
+.main-articles .container > h2 {
+  font-size: 4rem;
+}
+
+.article-content {
+  background-color: var(--dark-gray);
+}
+
+.article-content .header span:nth-child(1) {
+  color: var(--deep-orange);
+  font-size: 13px;
+  font-weight: bold;
+  padding: 6px 10px;
+  background-color: var(--dark-orange);
+}
+.article-content .header span:nth-child(2) {
+  font-size: 12px;
+}
+
+.article-content p {
+  margin-bottom: 6rem;
+}
+
+.article-content .footer span:last-child {
+  color: var(--deep-orange);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.article-content .footer .author-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: red;
+}
+
+.author-content span {
+  font-size: 13px;
+}
+
+.article-card {
+  min-height: 400px;
+  transition: border-color 0.4s;
+  border: 1px solid transparent;
+}
+
+.article-card .article-content h3 {
+  transition: color 0.4s;
+  color: white;
+}
+.article-content .footer span:last-child span {
+  transition: transform 0.4s;
+}
+
+.article-card:hover {
+  border-color: var(--deep-orange);
+}
+.article-card:hover .article-content h3 {
+  color: var(--deep-orange);
+}
+
+.article-card:hover .article-content .footer span:last-child span {
+  transform: translateX(3px);
+}
